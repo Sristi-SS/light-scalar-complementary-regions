@@ -1,2 +1,24 @@
 # light-scalar-complementary-regions
 Visualizing complementary exclusion regions for light scalars by combining Planck 2018 MCMC cosmological constraints with DEMO-class fusion reactor blanket sensitivity bounds.
+
+# Complementary Exclusion Regions for Light Scalars
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21100433.svg)](https://doi.org/10.5281/zenodo.21100433)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
+This repository contains the Python analysis pipeline to compute and visualize complementary exclusion regions for light scalar particles across the mass-coupling parameter space $(m_\phi, g_\phi)$. 
+
+It integrates cosmological bounds derived from Planck 2018 $N_{\text{eff}}$ Markov Chain Monte Carlo (MCMC) chains alongside sensitivity projections from DEMO-class fusion reactor blankets (WCLL/WCCB designs).
+
+##  Physics Overview
+
+The code evaluates the parameter space where a light scalar $\phi$ could potentially exist by overlaying seven experimental and observational constraints:
+1. **Cosmological $N_{\text{eff}}$ Bounds:** Extracted directly from Planck 2018 MCMC chain chains.
+2. **Fusion Reactor Projections:** Sensitivity bounds derived from neutron-flux assumptions and tritium breeding blanket interactions (DEMO / ITER parameters).
+3. **Complementary Region Extraction:** Identifies unconstrained parameter spaces where new physics/light scalars remain viable.
+
+## Quick Start
+
+### Prerequisites
+- Python 3.9+
+- Jupyter Notebook or Google Colab
