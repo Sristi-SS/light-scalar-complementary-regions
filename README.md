@@ -22,3 +22,9 @@ The code evaluates the parameter space where a light scalar $\phi$ could potenti
 ### Prerequisites
 - Python 3.9+
 - Jupyter Notebook or Google Colab
+
+## Citation and Research Paper
+- If you use this code or parameter space data in your research, please cite our open-access Zenodo preprint:
+  https://doi.org/10.5281/zenodo.21100433](https://doi.org/10.5281/zenodo.21100433)}
+## Pull requests:
+- Pull requests are welcome! If you would like to insert custom experimental curves or extend the mass-coupling sensitivity range, feel free to open an issue or submit a PR.
